@@ -40,4 +40,5 @@ public class JwtAccessDeniedHandler implements AccessDeniedHandler
         response.setContentType(MediaType.APPLICATION_JSON_VALUE);
         objectMapper.writeValue(response.getOutputStream(), errorResponse);
     }
+    
 }
